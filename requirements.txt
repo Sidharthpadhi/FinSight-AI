@@ -1,0 +1,55 @@
+# FinSight AI — Dependencies
+# Production-grade multi-agent financial intelligence platform
+
+# ── Core AI / Agents ────────────────────────────────────
+langgraph==1.2.11
+langchain==1.4.0
+langchain-classic==1.0.8          # EnsembleRetriever was moved here from langchain.retrievers
+langchain-core==1.6.3
+langchain-openai==1.6.2
+langchain-community==0.4.2
+langchain-chroma==1.1.0
+langchain-text-splitters==1.1.2
+openai==3.14.0
+
+# ── LLM Observability & Tracing ─────────────────────────
+
+# ── LLM Resilience ──────────────────────────────────────
+tenacity==9.0.0                    # Exponential backoff retry on LLM calls
+
+# ── Vector Store ────────────────────────────────────────
+chromadb==1.5.9
+
+# ── Hybrid Search (BM25 + dense vectors) ───────────────
+rank-bm25==0.2.2                   # BM25 keyword retrieval for ensemble RAG
+
+# ── Financial Data ──────────────────────────────────────
+yfinance==0.2.65                   # Live stock data (pinned for stability)
+
+# ── Web Search Tool ─────────────────────────────────────
+ddgs                               # Web search (renamed from duckduckgo-search)
+
+# ── Technical Analysis ──────────────────────────────────
+pandas_ta==0.3.14b                 # RSI, MACD, Bollinger Bands, ATR
+
+# ── API Backend ─────────────────────────────────────────
+fastapi==0.136.1
+uvicorn==0.47.0
+python-multipart==0.0.28
+aiofiles==25.1.0
+
+# ── Document Loaders ────────────────────────────────────
+pypdf==5.6.0                       # PDF loading
+
+# ── Utilities ───────────────────────────────────────────
+python-dotenv==1.2.2
+pydantic==2.13.4
+pydantic-settings==2.7.0
+httpx==0.28.1
+requests==2.34.2
+numpy>=1.26.0                      # Quantitative metrics (Sharpe, VaR)
+
+# ── Testing ─────────────────────────────────────────────
+pytest==8.3.5
+pytest-asyncio==0.24.0
+pytest-mock==3.14.0

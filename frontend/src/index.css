@@ -1,0 +1,69 @@
+/* ============================================================
+   FinSight AI — Global Design System
+   ============================================================
+   All CSS variables, resets, typography, and utility classes
+   live here. Components import this through main.jsx.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── CSS Custom Properties (Design Tokens) ── */
+:root {
+  /* Colors */
+  --bg-base:        #080b14;
+  --bg-surface:     #0e1320;
+  --bg-elevated:    #141927;
+  --bg-card:        #1a2035;
+  --border:         rgba(255,255,255,0.07);
+  --border-bright:  rgba(255,255,255,0.14);
+
+  /* Brand */
+  --purple:         #6366f1;
+  --purple-dark:    #4f52d4;
+  --violet:         #8b5cf6;
+  --indigo-glow:    rgba(99,102,241,0.15);
+
+  /* Semantic */
+  --green:          #10b981;
+  --green-dim:      rgba(16,185,129,0.12);
+  --red:            #ef4444;
+  --red-dim:        rgba(239,68,68,0.12);
+  --yellow:         #f59e0b;
+  --yellow-dim:     rgba(245,158,11,0.12);
+  --blue:           #3b82f6;
+
+  /* Text */
+  --text-primary:   #f0f2ff;
+  --text-secondary: #8892b0;
+  --text-muted:     #4a5568;
+
+  /* Spacing */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  18px;
+  --radius-xl:  24px;
+
+  /* Shadows */
+  --shadow-card:  0 4px 24px rgba(0,0,0,0.4);
+  --shadow-glow:  0 0 30px rgba(99,102,241,0.2);
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+
+/* ── Selection ── */
+::selection { background: rgba(99,102,241,0.35); }
